@@ -1,0 +1,15 @@
+{
+  "name": "osop",
+  "description": "OSOP (Open Standard Operating Protocol) plugins for AI coding assistants. Workflow logging, risk analysis, and self-optimization.",
+  "owner": {
+    "name": "OSOP",
+    "url": "https://github.com/Archie0125"
+  },
+  "plugins": [
+    {
+      "name": "osop-skill",
+      "source": "https://github.com/Archie0125/osop-skill",
+      "description": "OSOP workflow skill — session logging (.osop + .osoplog.yaml), HTML report generation, risk review, and self-optimization. Records what AI did step by step."
+    }
+  ]
+}
